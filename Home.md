@@ -42,11 +42,31 @@ git init: Transform the current directory into a Git repository
 git init <directory>: Transform a directory in the current path into a Git repository
 git init --bare: Create a new bare repository (a repository to be used as a remote repository only, that won't contain active development)
 
--git add- 
+-git add- The git add command is the first command in a chain of operations that tells Git to "keep" a snapshot of the current state of the project in the commit history. When git add is used as a standalone command, it moves pending changes from the working directory to the indexed files section.
 
 Sources
 
-https://github.com/git-guides/git-init
+https://github.com/git-guides/git-add
+
+Git-commit-A git commit is a command to view code structures as a finished file.
+
+Scources
+
+https://www.youtube.com/watch?v=yZISr7LtlKQ
+
+the Git PUSH command is necessary so that a new programmer who connects to the project can implement the current repository and add some other repository he needs to speed up the task. To execute this command, the new programmer writes the following command "git push new repo old repo"
+
+Git pool - this command is needed so that the main developer of the recent project can see all the latest changes of other programmers. This is necessary so that the main developer, when issuing a Git commit command, can see the current state of the project until the most recent change, so that he can evaluate the work of programmers, display current errors and give tasks to fix these errors, or simply change some conditions of the project.
+
+Scources 
+
+https://www.youtube.com/watch?v=te_ze95PMbY
+
+And last two question in your letter i cant answered . Because this area for me is very confuse. 
+
+Best Wishes Elchin
+
+
 
 
 
